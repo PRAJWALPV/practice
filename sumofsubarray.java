@@ -2,7 +2,7 @@ import java.util.Arrays;
 
  
 
-public class SubarraySum {
+public class sumofsubarray {
 
     public static int[] findSubarray(int[] arr, int target) {
 
